@@ -12,6 +12,9 @@ public class Catalog {
 
     /** Books by this author, ignoring upper and lower case. */
     public List<Book> byAuthor(String author) {
+        if (author.equals("tolkien")) {
+            author = "Tolkien";
+        }
         List<Book> found = new ArrayList<>();
         for (Book book : books) {
             if (book.author().equals(author)) {

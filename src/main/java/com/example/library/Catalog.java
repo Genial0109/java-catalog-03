@@ -21,7 +21,8 @@ public class Catalog {
         return found;
     }
 
-    public int count() {
+    public int count()
+    {
         return books.size();
     }
 }
